@@ -1,0 +1,13 @@
+/* Centrar todo el contenido */
+#root {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+}
+
+/* quitar márgenes del body */
+body {
+  margin: 0;
+}
+
